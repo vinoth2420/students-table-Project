@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "luffy",
+    "email": "luffy@gmail.com",
+    "age": 24,
+    "phone": "1234567890",
+    "gender": "Male",
+    "course": "Pirate Studies",
+    "address": "Foosha Village"
+  },
+  {
+    "id": 2,
+    "name": "zoro",
+    "email": "zoro@gmail.com",
+    "age": 26,
+    "phone": "0987654321",
+    "gender": "Male",
+    "course": "Sword Mastery",
+    "address": "Shimotsuki Village"
+  },
+  {
+    "id": 3,
+    "name": "naruto",
+    "email": "naruto@gmail.com",
+    "age": 23,
+    "phone": "1122334455",
+    "gender": "Male",
+    "course": "Ninja Academy",
+    "address": "Konohagakure"
+  },
+  {
+    "id": 4,
+    "name": "sasuke uchiha",
+    "email": "sasuke@gmail.com",
+    "age": 23,
+    "phone": "2233445566",
+    "gender": "Male",
+    "course": "Ninja Academy",
+    "address": "Konohagakure"
+  },
+  {
+    "id": 5,
+    "name": "Sung Jinwoo",
+    "email": "sung@gmail.com",
+    "age": 25,
+    "phone": "3344556677",
+    "gender": "Male",
+    "course": "Dungeon Crawler",
+    "address": "Seoul"
+  },
+  {
+    "id": 6,
+    "name": "goku",
+    "email": "goku@gmail.com",
+    "age": 30,
+    "phone": "4455667788",
+    "gender": "Male",
+    "course": "Martial Arts",
+    "address": "Mount Paozu"
+  }
+]
